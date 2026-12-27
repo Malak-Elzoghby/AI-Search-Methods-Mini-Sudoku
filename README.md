@@ -107,6 +107,9 @@ This project provides a practical demonstration of:
 
 ## Author
 
-**[Your Name]**
+**1. Malak Khaled ElZoghby**
+**2. Eman Ahmed Elbahnasy**
+**3. Zeinab Ahmed Abdullah**
+**4. Ibtesam Basem Muhammed**
 
  AI and Search Methods Project
